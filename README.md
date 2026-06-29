@@ -10,15 +10,11 @@ Built with Python, Scikit-learn, and Streamlit.
 
 ---
 
-## 🚀 Live Demo
-<!-- Add this after you deploy on Streamlit Cloud -->
-[Click here to try the app](#)
-
 ---
 
 ## 📊 Features
 - 20 input features across 5 categories
-- Random Forest classifier trained on student stress data
+- Naive bayes GaussianNB trained on student stress data
 - Real-time prediction with confidence score
 - Dark themed responsive UI
 
