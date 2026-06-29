@@ -35,7 +35,7 @@ Built with Python, Scikit-learn, and Streamlit.
 
 1. Clone the repo
 ```bash
-   git clone https://github.com/YOUR_USERNAME/burnout-predictor.git
+   https://github.com/sachinky0/sachinky01BurnoutPrediction.git
    cd burnout-predictor
 ```
 
